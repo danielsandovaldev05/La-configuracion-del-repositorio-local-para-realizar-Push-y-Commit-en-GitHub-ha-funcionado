@@ -1,0 +1,1 @@
+La configuración del repositorio local para realizar Push y Commit ha funcionado.
